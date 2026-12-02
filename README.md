@@ -2,20 +2,21 @@
 [![rank](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/hajilok/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/rank.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/hajilok/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/reward.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1?ref=41fw6r6c)
 
-# The Rinsed Pasta Apology — Rinsing cooked pasta is apologising to the sauce for ruining dinner on purpose.
+# The Salad Credit — Nobody craves salad; they crave credit for eating salad.
 
-One sharp, funny sentence arguing an unpopular food opinion: rinsing cooked pasta
-is a crime against the sauce, committed on purpose, in front of the cook. It is the
-kind of line a guest would actually blurt out mid-meal — and the kind of opinion
+One sharp, funny sentence arguing an unpopular food opinion: nobody at the
+table actually wants the salad — they want the credit for eating it. It is the
+kind of line a guest would actually blurt out mid-meal, and the kind of opinion
 that starts an argument at any dinner table.
 
 ## The entry
 
-> Rinsing cooked pasta is apologising to the sauce for ruining dinner on purpose.
+> Nobody craves salad; they crave credit for eating salad.
 
-79 characters, one sentence, plain text. No clichés, no reheated takes: the rinse
-is a real habit people defend at the table, the apology frame gives it a sharp
-turn of phrase, and "ruining dinner" puts everyone at the table on the hook.
+56 characters, 9 words, one sentence, plain text. No clichés, no reheated
+takes: the parallel "crave / crave" turn lands out loud, everyone has sat
+beside a salad-orderer collecting virtue points, and the line says it in
+about half the length limit.
 
 ## Run
 
